@@ -6,7 +6,7 @@ export function AppRoutes() {
     return(
         <Routes>
             <Route path="/" index element={<Home />} />
-            <Route path="/products" index element={<Products />} />
+            <Route path="/products" element={<Products />} />
         </Routes>
     )
 }
